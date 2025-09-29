@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+
+<body>
+    <form action="#" method="post">
+        <h2>Registro </h2>
+        <table>
+            <tr>
+                <td><label for="nombres">Nombres:</label></td>
+                <td><input type="text" id="nombres" name="nombres" required></td>
+            </tr>
+
+            <tr>
+                <td><label for="cedula">Número de cédula:</label></td>
+                <td><input type="number" id="cedula" name="cedula" required></td>
+            </tr>
+
+            <tr>
+                <td><label for="fechaNacimiento">Fecha de nacimiento:</label></td>
+                <td><input type="date" id="fechaNacimiento" name="fechaNacimiento" required></td>
+            </tr>
+
+            <tr>
+                <td><label for="ciudad">Ciudad:</label></td>
+                <td><input type="text" id="ciudad" name="ciudad" required></td>
+            </tr>
+
+            <tr>
+                <td><label for="correo">Correo:</label></td>
+                <td><input type="email" id="correo" name="correo" required></td>
+            </tr>
+
+            <tr>
+                <td><label for="telefono">Teléfono:</label></td>
+                <td><input type="tel" id="telefono" name="telefono"></td>
+            </tr>
+
+            <tr>
+                <td><label for="direccion">Dirección:</label></td>
+                <td><textarea id="direccion" name="direccion" rows="3" required></textarea></td>
+            </tr>
+
+            <tr>
+                <td><label for="estadoCivil">Estado civil:</label></td>
+                <td>
+                    <select id="estadoCivil" name="estadoCivil" required>
+                        <option value="">Seleccione...</option>
+                        <option value="soltero">Soltero(a)</option>
+                        <option value="casado">Casado(a)</option>
+                        <option value="divorciado">Divorciado(a)</option>
+                        <option value="viudo">Viudo(a)</option>
+                        <option value="unionLibre">Unión Libre</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="etnia">Etnia:</label></td>
+                <td>
+                    <select id="etnia" name="etnia" required>
+                        <option value="">Seleccione...</option>
+                        <option value="mestizo">Mestizo(a)</option>
+                        <option value="indigena">Indígena</option>
+                        <option value="afrodescendiente">Afrodescendiente</option>
+                        <option value="blanco">Blanco(a)</option>
+                        <option value="montubio">Montubio(a)</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label>Género:</label></td>
+                <td class="radio-group">
+                    <input type="radio" id="masculino" name="genero" value="masculino" required>
+                    <label for="masculino">Masculino</label>
+
+                    <input type="radio" id="femenino" name="genero" value="femenino">
+                    <label for="femenino">Femenino</label>
+
+                    <input type="radio" id="otro" name="genero" value="otro">
+                    <label for="otro">Otro</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label>Hábitos:</label></td>
+                <td class="habitos-group">
+                    <input type="checkbox" id="fuma" name="habitos[]" value="fuma">
+                    <label for="fuma">Fuma</label>
+
+                    <input type="checkbox" id="tomaAlcohol" name="habitos[]" value="tomaAlcohol">
+                    <label for="tomaAlcohol">Toma alcohol</label>
+
+                    <input type="checkbox" id="consumeDrogas" name="habitos[]" value="consumeDrogas">
+                    <label for="consumeDrogas">Consume drogas</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2" class="button-row">
+                    <input type="submit" value="Enviar">
+                    <input type="reset" value="Limpiar">
+                </td>
+            </tr>
+
+        </table>
+    </form>
+</body>
+
+</html>
